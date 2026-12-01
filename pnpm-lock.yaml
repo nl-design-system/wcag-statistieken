@@ -10,13 +10,13 @@ importers:
     devDependencies:
       '@nl-design-system/eslint-config':
         specifier: ^0.0.1
-        version: 0.0.1(eslint@9.16.0)
+        version: 0.0.1(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint:
         specifier: ^9.16.0
-        version: 9.16.0
+        version: 9.16.0(supports-color@7.2.0)
       http-server:
         specifier: ^14.1.1
-        version: 14.1.1
+        version: 14.1.1(debug@4.3.7(supports-color@7.2.0))(supports-color@7.2.0)
       prettier:
         specifier: ^3.4.2
         version: 3.4.2
@@ -301,8 +301,8 @@ packages:
     resolution: {integrity: sha512-utCYNzRSQIZNPIcGZdQc92UVJYAhtGAteCFg0yRaFm8f0P+CPtyGyHXJcGXnffjCybUCEx3FQ2G7U3/o9eIkVQ==}
     engines: {node: '>= 0.4.0'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   data-view-buffer@1.0.1:
@@ -1088,27 +1088,27 @@ packages:
 
 snapshots:
 
-  '@eslint-community/eslint-utils@4.4.1(eslint@9.16.0)':
+  '@eslint-community/eslint-utils@4.4.1(eslint@9.16.0(supports-color@7.2.0))':
     dependencies:
-      eslint: 9.16.0
+      eslint: 9.16.0(supports-color@7.2.0)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.1': {}
 
-  '@eslint/config-array@0.19.0':
+  '@eslint/config-array@0.19.0(supports-color@7.2.0)':
     dependencies:
       '@eslint/object-schema': 2.1.4
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       minimatch: 3.1.2
     transitivePeerDependencies:
       - supports-color
 
   '@eslint/core@0.9.0': {}
 
-  '@eslint/eslintrc@3.2.0':
+  '@eslint/eslintrc@3.2.0(supports-color@7.2.0)':
     dependencies:
       ajv: 6.12.6
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       espree: 10.3.0
       globals: 14.0.0
       ignore: 5.3.2
@@ -1149,16 +1149,16 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.1': {}
 
-  '@nl-design-system/eslint-config@0.0.1(eslint@9.16.0)':
+  '@nl-design-system/eslint-config@0.0.1(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@eslint/js': 9.14.0
       '@eslint/json': 0.6.0
-      eslint: 9.16.0
-      eslint-config-prettier: 9.1.0(eslint@9.16.0)
-      eslint-plugin-perfectionist: 3.9.1(eslint@9.16.0)
-      eslint-plugin-react: 7.37.2(eslint@9.16.0)
+      eslint: 9.16.0(supports-color@7.2.0)
+      eslint-config-prettier: 9.1.0(eslint@9.16.0(supports-color@7.2.0))
+      eslint-plugin-perfectionist: 3.9.1(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      eslint-plugin-react: 7.37.2(eslint@9.16.0(supports-color@7.2.0))
       globals: 15.12.0
-      typescript-eslint: 8.13.0(eslint@9.16.0)
+      typescript-eslint: 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
     transitivePeerDependencies:
       - astro-eslint-parser
       - supports-color
@@ -1183,15 +1183,15 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@typescript-eslint/eslint-plugin@8.13.0(@typescript-eslint/parser@8.13.0(eslint@9.16.0))(eslint@9.16.0)':
+  '@typescript-eslint/eslint-plugin@8.13.0(@typescript-eslint/parser@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@eslint-community/regexpp': 4.12.1
-      '@typescript-eslint/parser': 8.13.0(eslint@9.16.0)
+      '@typescript-eslint/parser': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@typescript-eslint/scope-manager': 8.13.0
-      '@typescript-eslint/type-utils': 8.13.0(eslint@9.16.0)
-      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0)
+      '@typescript-eslint/type-utils': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@typescript-eslint/visitor-keys': 8.13.0
-      eslint: 9.16.0
+      eslint: 9.16.0(supports-color@7.2.0)
       graphemer: 1.4.0
       ignore: 5.3.2
       natural-compare: 1.4.0
@@ -1199,14 +1199,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.13.0(eslint@9.16.0)':
+  '@typescript-eslint/parser@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.13.0
       '@typescript-eslint/types': 8.13.0
-      '@typescript-eslint/typescript-estree': 8.13.0
+      '@typescript-eslint/typescript-estree': 8.13.0(supports-color@7.2.0)
       '@typescript-eslint/visitor-keys': 8.13.0
-      debug: 4.3.7
-      eslint: 9.16.0
+      debug: 4.3.7(supports-color@7.2.0)
+      eslint: 9.16.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -1220,11 +1220,11 @@ snapshots:
       '@typescript-eslint/types': 8.17.0
       '@typescript-eslint/visitor-keys': 8.17.0
 
-  '@typescript-eslint/type-utils@8.13.0(eslint@9.16.0)':
+  '@typescript-eslint/type-utils@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@typescript-eslint/typescript-estree': 8.13.0
-      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0)
-      debug: 4.3.7
+      '@typescript-eslint/typescript-estree': 8.13.0(supports-color@7.2.0)
+      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
       ts-api-utils: 1.4.3
     transitivePeerDependencies:
       - eslint
@@ -1234,11 +1234,11 @@ snapshots:
 
   '@typescript-eslint/types@8.17.0': {}
 
-  '@typescript-eslint/typescript-estree@8.13.0':
+  '@typescript-eslint/typescript-estree@8.13.0(supports-color@7.2.0)':
     dependencies:
       '@typescript-eslint/types': 8.13.0
       '@typescript-eslint/visitor-keys': 8.13.0
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       fast-glob: 3.3.2
       is-glob: 4.0.3
       minimatch: 9.0.5
@@ -1247,11 +1247,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/typescript-estree@8.17.0':
+  '@typescript-eslint/typescript-estree@8.17.0(supports-color@7.2.0)':
     dependencies:
       '@typescript-eslint/types': 8.17.0
       '@typescript-eslint/visitor-keys': 8.17.0
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       fast-glob: 3.3.2
       is-glob: 4.0.3
       minimatch: 9.0.5
@@ -1260,24 +1260,24 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.13.0(eslint@9.16.0)':
+  '@typescript-eslint/utils@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0)
+      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0(supports-color@7.2.0))
       '@typescript-eslint/scope-manager': 8.13.0
       '@typescript-eslint/types': 8.13.0
-      '@typescript-eslint/typescript-estree': 8.13.0
-      eslint: 9.16.0
+      '@typescript-eslint/typescript-estree': 8.13.0(supports-color@7.2.0)
+      eslint: 9.16.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@typescript-eslint/utils@8.17.0(eslint@9.16.0)':
+  '@typescript-eslint/utils@8.17.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0)
+      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0(supports-color@7.2.0))
       '@typescript-eslint/scope-manager': 8.17.0
       '@typescript-eslint/types': 8.17.0
-      '@typescript-eslint/typescript-estree': 8.17.0
-      eslint: 9.16.0
+      '@typescript-eslint/typescript-estree': 8.17.0(supports-color@7.2.0)
+      eslint: 9.16.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -1418,7 +1418,7 @@ snapshots:
 
   corser@2.0.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1442,13 +1442,17 @@ snapshots:
       es-errors: 1.3.0
       is-data-view: 1.0.1
 
-  debug@3.2.7:
+  debug@3.2.7(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
-  debug@4.3.7:
+  debug@4.3.7(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   deep-is@0.1.4: {}
 
@@ -1563,22 +1567,22 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@9.1.0(eslint@9.16.0):
+  eslint-config-prettier@9.1.0(eslint@9.16.0(supports-color@7.2.0)):
     dependencies:
-      eslint: 9.16.0
+      eslint: 9.16.0(supports-color@7.2.0)
 
-  eslint-plugin-perfectionist@3.9.1(eslint@9.16.0):
+  eslint-plugin-perfectionist@3.9.1(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       '@typescript-eslint/types': 8.17.0
-      '@typescript-eslint/utils': 8.17.0(eslint@9.16.0)
-      eslint: 9.16.0
+      '@typescript-eslint/utils': 8.17.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      eslint: 9.16.0(supports-color@7.2.0)
       minimatch: 9.0.5
       natural-compare-lite: 1.4.0
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  eslint-plugin-react@7.37.2(eslint@9.16.0):
+  eslint-plugin-react@7.37.2(eslint@9.16.0(supports-color@7.2.0)):
     dependencies:
       array-includes: 3.1.8
       array.prototype.findlast: 1.2.5
@@ -1586,7 +1590,7 @@ snapshots:
       array.prototype.tosorted: 1.1.4
       doctrine: 2.1.0
       es-iterator-helpers: 1.2.0
-      eslint: 9.16.0
+      eslint: 9.16.0(supports-color@7.2.0)
       estraverse: 5.3.0
       hasown: 2.0.2
       jsx-ast-utils: 3.3.5
@@ -1609,13 +1613,13 @@ snapshots:
 
   eslint-visitor-keys@4.2.0: {}
 
-  eslint@9.16.0:
+  eslint@9.16.0(supports-color@7.2.0):
     dependencies:
-      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0)
+      '@eslint-community/eslint-utils': 4.4.1(eslint@9.16.0(supports-color@7.2.0))
       '@eslint-community/regexpp': 4.12.1
-      '@eslint/config-array': 0.19.0
+      '@eslint/config-array': 0.19.0(supports-color@7.2.0)
       '@eslint/core': 0.9.0
-      '@eslint/eslintrc': 3.2.0
+      '@eslint/eslintrc': 3.2.0(supports-color@7.2.0)
       '@eslint/js': 9.16.0
       '@eslint/plugin-kit': 0.2.3
       '@humanfs/node': 0.16.6
@@ -1625,8 +1629,8 @@ snapshots:
       '@types/json-schema': 7.0.15
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.6
-      debug: 4.3.7
+      cross-spawn: 7.1.2
+      debug: 4.3.7(supports-color@7.2.0)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.2.0
       eslint-visitor-keys: 4.2.0
@@ -1706,7 +1710,9 @@ snapshots:
 
   flatted@3.3.2: {}
 
-  follow-redirects@1.15.9: {}
+  follow-redirects@1.15.9(debug@4.3.7(supports-color@7.2.0)):
+    optionalDependencies:
+      debug: 4.3.7(supports-color@7.2.0)
 
   for-each@0.3.3:
     dependencies:
@@ -1786,26 +1792,26 @@ snapshots:
     dependencies:
       whatwg-encoding: 2.0.0
 
-  http-proxy@1.18.1:
+  http-proxy@1.18.1(debug@4.3.7(supports-color@7.2.0)):
     dependencies:
       eventemitter3: 4.0.7
-      follow-redirects: 1.15.9
+      follow-redirects: 1.15.9(debug@4.3.7(supports-color@7.2.0))
       requires-port: 1.0.0
     transitivePeerDependencies:
       - debug
 
-  http-server@14.1.1:
+  http-server@14.1.1(debug@4.3.7(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       basic-auth: 2.0.1
       chalk: 4.1.2
       corser: 2.0.1
       he: 1.2.0
       html-encoding-sniffer: 3.0.0
-      http-proxy: 1.18.1
+      http-proxy: 1.18.1(debug@4.3.7(supports-color@7.2.0))
       mime: 1.6.0
       minimist: 1.2.8
       opener: 1.5.2
-      portfinder: 1.0.32
+      portfinder: 1.0.32(supports-color@7.2.0)
       secure-compare: 3.0.1
       union: 0.5.0
       url-join: 4.0.1
@@ -2072,10 +2078,10 @@ snapshots:
 
   picomatch@2.3.1: {}
 
-  portfinder@1.0.32:
+  portfinder@1.0.32(supports-color@7.2.0):
     dependencies:
       async: 2.6.4
-      debug: 3.2.7
+      debug: 3.2.7(supports-color@7.2.0)
       mkdirp: 0.5.6
     transitivePeerDependencies:
       - supports-color
@@ -2277,11 +2283,11 @@ snapshots:
       possible-typed-array-names: 1.0.0
       reflect.getprototypeof: 1.0.7
 
-  typescript-eslint@8.13.0(eslint@9.16.0):
+  typescript-eslint@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.13.0(@typescript-eslint/parser@8.13.0(eslint@9.16.0))(eslint@9.16.0)
-      '@typescript-eslint/parser': 8.13.0(eslint@9.16.0)
-      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0)
+      '@typescript-eslint/eslint-plugin': 8.13.0(@typescript-eslint/parser@8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      '@typescript-eslint/parser': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      '@typescript-eslint/utils': 8.13.0(eslint@9.16.0(supports-color@7.2.0))(supports-color@7.2.0)
     transitivePeerDependencies:
       - eslint
       - supports-color
